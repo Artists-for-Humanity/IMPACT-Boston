@@ -23,7 +23,7 @@ export default function ClassDescriptionsBlock({
   const props = resolveClassDescriptionsBlock(section);
 
   const descriptionLinks = props.description?.toLowerCase().includes("newsletter")
-    ? [{ keyword: "Join our newsletter", href: "https://impactboston.app.neoncrm.com/np/clients/impactboston/subscribe.jsp", openInNewTab: true as const }]
+    ? [{ keyword: "Join our newsletter", href: "https://impactboston.app.neoncrm.com/forms/email-list-signup", openInNewTab: true as const }]
     : [];
 
   return (

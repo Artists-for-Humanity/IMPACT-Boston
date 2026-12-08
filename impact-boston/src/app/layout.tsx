@@ -51,7 +51,7 @@ const jsonLd = {
   email: "info@impactboston.org",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "89 South Street, Suite 600",
+    streetAddress: "89 South Street, Suite #600",
     addressLocality: "Boston",
     addressRegion: "MA",
     postalCode: "02111",

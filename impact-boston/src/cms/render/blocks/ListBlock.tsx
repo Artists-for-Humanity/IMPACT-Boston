@@ -23,7 +23,7 @@ export default function ListBlock({
   const props = resolveListBlock(section);
 
   const descriptionLinks: DescriptionLink[] = props.description?.toLowerCase().includes("newsletter")
-    ? [{ keyword: "newsletter", href: "https://impactboston.app.neoncrm.com/np/clients/impactboston/subscribe.jsp", openInNewTab: true }]
+    ? [{ keyword: "newsletter", href: "https://impactboston.app.neoncrm.com/forms/email-list-signup", openInNewTab: true }]
     : [];
 
   return (
