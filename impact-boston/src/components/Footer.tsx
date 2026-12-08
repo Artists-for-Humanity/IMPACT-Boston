@@ -35,7 +35,7 @@ export default function Footer() {
             <div className="flex flex-col gap-6 md:flex-row md:gap-12 lg:flex-col lg:gap-6">
               <div>
                 <p className="p2 font-bold text-white">Address</p>
-                <p className="p2 text-[#888]">89 South Street, Suite 600 Boston, MA</p>
+                <p className="p2 text-[#888]">89 South Street, Suite #600, Boston, MA 02111</p>
               </div>
               <div>
                 <p className="p2 font-bold text-white">Email</p>
@@ -62,7 +62,7 @@ export default function Footer() {
             </div>
 
             <a
-              href="https://impactboston.app.neoncrm.com/np/clients/impactboston/subscribe.jsp"
+              href="https://impactboston.app.neoncrm.com/forms/email-list-signup"
               target="_blank"
               rel="noopener noreferrer"
               className="w-full flex h-16 px-[19px] py-5 justify-between items-center self-stretch bg-[#1F2122] hover:bg-[#2a2c2d] transition-colors text-white text-center p2 md:font-medium lg:font-medium"
